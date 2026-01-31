@@ -91,5 +91,5 @@ npx playwright show-report
 This project successfully demonstrates **UI automation testing** for a Sinhala language–based system using **Playwright**. The test cases validate both **correct behavior** and **error handling**, providing a structured evaluation of system accuracy and usability.
 Author
 **Nawodya Subhashitha**
-IT3040 – Software Quality Assurance
+IT3040 – IT23430822
 
