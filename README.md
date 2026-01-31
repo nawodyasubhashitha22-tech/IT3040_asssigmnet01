@@ -92,4 +92,4 @@ This project successfully demonstrates **UI automation testing** for a Sinhala l
 Author
 **Nawodya Subhashitha**
 IT3040 – Software Quality Assurance
-*This README is written to meet academic submission standards.*
+
