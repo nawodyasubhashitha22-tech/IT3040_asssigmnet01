@@ -83,7 +83,7 @@ npx playwright show-report
   * Converted Sinhala output
   * UI stability
 * Assertions compare **expected Sinhala Unicode output** with actual output
--- ⚠ Limitations Identified
+--  Limitations Identified
 * Some complex Singlish spellings are not consistently converted
 * No suggestion or error message for invalid inputs
 * Conversion accuracy depends heavily on predefined mappings
